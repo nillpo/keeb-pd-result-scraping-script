@@ -14,13 +14,13 @@
     "dev": "node --watch --watch-path=./src --watch-path=./builder.ts builder.ts"
   },
   "devDependencies": {
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "jsdom": "31.0.1",
-    "oxfmt": "0.78.0",
-    "oxlint": "1.93.0",
-    "rolldown": "1.3.2",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
+    "rolldown": "1.3.4",
     "typescript": "7.0.2",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=26.13.1"
